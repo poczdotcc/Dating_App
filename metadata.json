@@ -1,0 +1,6 @@
+{
+  "name": "The Dating App",
+  "description": "A playful minimalist dating app with a five-question personality quiz and a tongue-in-cheek surprise when loading your matches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

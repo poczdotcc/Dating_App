@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">The Dating App</string>
+
+    <!-- Welcome / Log On -->
+    <string name="welcome_eyebrow">CURATED COMPATIBILITY</string>
+    <string name="welcome_title">The Dating App</string>
+    <string name="welcome_subtitle">Answer five quick questions to build your personality profile and unlock your top matches.</string>
+    <string name="welcome_name_label">First name (optional)</string>
+    <string name="welcome_name_placeholder">What should we call you?</string>
+    <string name="welcome_cta">Log On &amp; Start Profile</string>
+    <string name="welcome_hero_content_desc">Editorial illustration of two people clinking glasses at a table with floating hearts</string>
+    <string name="welcome_badge_questions">5 Questions</string>
+    <string name="welcome_badge_duration">1 Min Profile</string>
+    <string name="welcome_badge_matching">Smart Matching</string>
+
+    <!-- Quiz -->
+    <string name="quiz_step_format">Question %1$d of %2$d</string>
+    <string name="quiz_back_content_desc">Previous question</string>
+    <string name="quiz_next_button">Continue</string>
+    <string name="quiz_finish_button">Find My Matches</string>
+    <string name="quiz_profile_progress_label">Personality Profile</string>
+
+    <!-- Question 1 -->
+    <string name="q1_category">FIRST IMPRESSIONS</string>
+    <string name="q1_prompt">What is your ideal first date?</string>
+    <string name="q1_opt1_title">Candlelit dinner &amp; deep talk</string>
+    <string name="q1_opt1_sub">Two hours fly by like ten minutes</string>
+    <string name="q1_opt2_title">Street food &amp; midnight stroll</string>
+    <string name="q1_opt2_sub">Spontaneous detours encouraged</string>
+    <string name="q1_opt3_title">Competitive trivia or arcade</string>
+    <string name="q1_opt3_sub">Loser buys the next round</string>
+    <string name="q1_opt4_title">10 AM coffee, home by noon</string>
+    <string name="q1_opt4_sub">Low pressure, high caffeine</string>
+
+    <!-- Question 2 -->
+    <string name="q2_category">WEEKEND ENERGY</string>
+    <string name="q2_prompt">Where can we find you on a Friday night?</string>
+    <string name="q2_opt1_title">Out until the lights come on</string>
+    <string name="q2_opt1_sub">Music loud, energy endless</string>
+    <string name="q2_opt2_title">Takeout &amp; a comfort movie</string>
+    <string name="q2_opt2_sub">Phone on Do Not Disturb</string>
+    <string name="q2_opt3_title">Hosting friends for dinner</string>
+    <string name="q2_opt3_sub">Playlist curated, snacks abundant</string>
+    <string name="q2_opt4_title">Trying that new spot in town</string>
+    <string name="q2_opt4_sub">Always chasing a good recommendation</string>
+
+    <!-- Question 3 -->
+    <string name="q3_category">CONVERSATION</string>
+    <string name="q3_prompt">What is your texting style?</string>
+    <string name="q3_opt1_title">Instant replies &amp; voice notes</string>
+    <string name="q3_opt1_sub">Basically a mini podcast</string>
+    <string name="q3_opt2_title">Thoughtful novels at midnight</string>
+    <string name="q3_opt2_sub">Quality over speed</string>
+    <string name="q3_opt3_title">Memes as a love language</string>
+    <string name="q3_opt3_sub">A curated reel says it all</string>
+    <string name="q3_opt4_title">Skip the typing, let us meet up</string>
+    <string name="q3_opt4_sub">Better in real life anyway</string>
+
+    <!-- Question 4 -->
+    <string name="q4_category">GREEN FLAGS</string>
+    <string name="q4_prompt">Which green flag wins you over fastest?</string>
+    <string name="q4_opt1_title">Kindness to everyone around</string>
+    <string name="q4_opt1_sub">And remembering the little details</string>
+    <string name="q4_opt2_title">Unmatched sense of humor</string>
+    <string name="q4_opt2_sub">Laughing until my ribs hurt</string>
+    <string name="q4_opt3_title">Obsessive niche passion</string>
+    <string name="q4_opt3_sub">Tell me everything about it</string>
+    <string name="q4_opt4_title">Actually showing up on time</string>
+    <string name="q4_opt4_sub">Honestly, top-tier romance</string>
+
+    <!-- Question 5 -->
+    <string name="q5_category">INTENTIONS</string>
+    <string name="q5_prompt">What are you hoping to find here?</string>
+    <string name="q5_opt1_title">My Sunday-morning person</string>
+    <string name="q5_opt1_sub">Something real and lasting</string>
+    <string name="q5_opt2_title">Great chemistry &amp; good stories</string>
+    <string name="q5_opt2_sub">Let us see where the spark goes</string>
+    <string name="q5_opt3_title">Someone to split appetizers with</string>
+    <string name="q5_opt3_sub">So we can order four things</string>
+    <string name="q5_opt4_title">Someone who gets my jokes</string>
+    <string name="q5_opt4_sub">The bar is surprisingly high</string>
+
+    <!-- Personality Archetypes -->
+    <string name="archetype_romantic_title">The Midnight Romantic</string>
+    <string name="archetype_romantic_traits">Deep Talks • Warm Heart • Main Character</string>
+    <string name="archetype_spark_title">The Spontaneous Spark</string>
+    <string name="archetype_spark_traits">Adventurous • Quick Wit • Good Energy</string>
+    <string name="archetype_cozy_title">The Cozy Connoisseur</string>
+    <string name="archetype_cozy_traits">Thoughtful • Great Taste • Loyal</string>
+    <string name="archetype_charmer_title">The Playful Charmer</string>
+    <string name="archetype_charmer_traits">Sharp Humor • Easygoing • Crowd Favorite</string>
+
+    <!-- Matches Loading & Punchline -->
+    <string name="matches_title">Your Matches</string>
+    <string name="matches_profile_ready_named">%1$s\'s Personality Profile</string>
+    <string name="matches_profile_ready_default">Your Personality Profile</string>
+    <string name="matches_status_1">Analyzing your 5 answers…</string>
+    <string name="matches_status_2">Scanning compatible singles nearby…</string>
+    <string name="matches_status_3">Filtering out fish photos &amp; ghosters…</string>
+    <string name="matches_status_4">Calculating chemistry score…</string>
+    <string name="matches_status_5">Loading your top matches…</string>
+    <string name="matches_percent_format">%1$d%%</string>
+
+    <!-- Post-it Note Punchline -->
+    <string name="postit_main_message">Just go to a bar, you will have much better luck</string>
+    <string name="postit_ps_format">P.S. Take that \"%1$s\" energy outside.</string>
+    <string name="postit_start_over">Start Over</string>
+    <string name="postit_replay_crack">Replay</string>
+    <string name="postit_note_content_desc">Yellow sticky note over a cracked screen reading: Just go to a bar, you will have much better luck</string>
+</resources>
